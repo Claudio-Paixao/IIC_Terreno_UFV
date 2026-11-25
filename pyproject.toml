@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iic-terreno-ufv"
+version = "0.1.0"
+description = "Classificacao de favorabilidade de terrenos para usinas fotovoltaicas com aprendizado de maquina"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "ezdxf>=1.1", "matplotlib>=3.7", "shapely>=2.1.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+learning = ["scikit-learn>=1.5,<2"]
+
+[project.scripts]
+terrain-tin = "solar_terrain.app:main"
+terrain-tin-cli = "solar_terrain.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

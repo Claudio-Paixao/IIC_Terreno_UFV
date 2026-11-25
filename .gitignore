@@ -1,0 +1,47 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Cache e arquivos compilados Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Arquivos de distribuicao
+build/
+dist/
+
+# Dados de entrada e resultados computacionais
+data/
+output/
+outputs/
+results/
+logs/
+
+# Arquivos topograficos e matrizes de processamento
+*.dxf
+*.dae
+*.npz
+*.npy
+*.tif
+*.tiff
+
+# Configuracoes locais e credenciais
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Arquivos temporarios
+*.tmp
+*.bak
+*.log
+~$*
