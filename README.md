@@ -53,11 +53,12 @@ Validacao no Windows com Python 3.15.2:
 
 ## Dados e reproducao
 
-O codigo esta publicado. Os cinco terrenos anonimizados T1--T5 e o snapshot experimental E03.4 ainda nao estao disponiveis nesta branch; a transferencia dos binarios esta pendente. A validacao local dos dados e a repeticao da Random Forest/P2 foram concluidas.
+O codigo esta publicado. Os cinco terrenos anonimizados T1--T5 e o snapshot experimental E03.4 podem ser obtidos no [ZIP da Release iic-2026-dados-v1](https://github.com/Claudio-Paixao/IIC_Terreno_UFV/releases/tag/iic-2026-dados-v1) (marcada no GitHub como pre-lancamento). Os NPZ sao disponibilizados no anexo binario, e nao na arvore de arquivos Git. A validacao dos dados e a repeticao da Random Forest/P2 foram concluidas.
 
 - [Situacao atual da disponibilizacao dos dados](docs/STATUS_DADOS.md)
 - [Instrucoes de reproducao](docs/REPRODUCAO.md)
 - [Evidencias de validacao](docs/VALIDACAO.md)
+- [Pacote binario, hash e instrucao de extracao](docs/PACOTE_DADOS_V1.md)
 
 A licenca MIT do software nao determina a licenca dos dados topograficos.
 
