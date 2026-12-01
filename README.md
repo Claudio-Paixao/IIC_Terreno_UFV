@@ -51,9 +51,15 @@ Modulo E03:
 Validacao no Windows com Python 3.15.2:
 247 testes aprovados, 30 omitidos e nenhuma falha.
 
-## Dados
+## Dados e reproducao
 
-Os levantamentos topograficos reais e os resultados privados dos experimentos nao estao incluidos nesta distribuicao.
+O codigo esta publicado. Os cinco terrenos anonimizados T1--T5 e o snapshot experimental E03.4 ainda nao estao disponiveis nesta branch; a transferencia dos binarios esta pendente. A validacao local dos dados e a repeticao da Random Forest/P2 foram concluidas.
+
+- [Situacao atual da disponibilizacao dos dados](docs/STATUS_DADOS.md)
+- [Instrucoes de reproducao](docs/REPRODUCAO.md)
+- [Evidencias de validacao](docs/VALIDACAO.md)
+
+A licenca MIT do software nao determina a licenca dos dados topograficos.
 
 ## Licenca e citacao
 
