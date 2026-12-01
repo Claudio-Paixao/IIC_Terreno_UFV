@@ -9,4 +9,4 @@ Os cinco conjuntos topográficos anonimizados T1–T5, o snapshot E03.4 e os met
 
 A licença **MIT** do software publicado no repositório é distinta da licença dos dados.
 
-A transferência dos dados ao GitHub só estará concluída após a presença verificável do arquivo binário na Release `iic-2026-dados-v1`.
+O arquivo binário foi publicado na [Release `iic-2026-dados-v1`](https://github.com/Claudio-Paixao/IIC_Terreno_UFV/releases/tag/iic-2026-dados-v1) em 01/12/2026.
